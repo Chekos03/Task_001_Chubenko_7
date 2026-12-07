@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /Users/maksim/Desktop/projects/neoversity/practice1-shopping-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/maksim/Desktop/projects/neoversity/practice1-shopping-agent
+configfile: pyproject.toml
+plugins: langsmith-0.16.9, anyio-4.16.0
+collecting ... collected 30 items
+
+tests/test_plan_execute.py::test_replan_when_product_out_of_stock PASSED [  3%]
+tests/test_react.py::test_basic_react_loop PASSED                        [  6%]
+tests/test_react.py::test_repeat_detection_stops_agent PASSED            [ 10%]
+tests/test_react.py::test_max_steps_limit PASSED                         [ 13%]
+tests/test_react.py::test_hitl_interrupts_and_approve_executes PASSED    [ 16%]
+tests/test_react.py::test_hitl_reject_does_not_execute PASSED            [ 20%]
+tests/test_react.py::test_timeout_stops_agent PASSED                     [ 23%]
+tests/test_schemas.py::test_product_id_is_normalized PASSED              [ 26%]
+tests/test_schemas.py::test_product_id_wrong_format_rejected PASSED      [ 30%]
+tests/test_schemas.py::test_search_negative_price_rejected PASSED        [ 33%]
+tests/test_schemas.py::test_unknown_store_rejected PASSED                [ 36%]
+tests/test_schemas.py::test_duplicate_stores_removed PASSED              [ 40%]
+tests/test_schemas.py::test_city_is_capitalized_and_digits_rejected PASSED [ 43%]
+tests/test_schemas.py::test_promo_code_uppercased_and_format_checked PASSED [ 46%]
+tests/test_schemas.py::test_order_quantity_out_of_range[0] PASSED        [ 50%]
+tests/test_schemas.py::test_order_quantity_out_of_range[6] PASSED        [ 53%]
+tests/test_schemas.py::test_order_quantity_out_of_range[-1] PASSED       [ 56%]
+tests/test_schemas.py::test_order_short_address_rejected PASSED          [ 60%]
+tests/test_schemas.py::test_valid_order_input PASSED                     [ 63%]
+tests/test_tools.py::test_search_respects_max_price_and_anc PASSED       [ 66%]
+tests/test_tools.py::test_search_nothing_found_is_error PASSED           [ 70%]
+tests/test_tools.py::test_price_compare_sorted_cheapest_first PASSED     [ 73%]
+tests/test_tools.py::test_unknown_product_returns_error_json PASSED      [ 76%]
+tests/test_tools.py::test_stock_out_of_stock PASSED                      [ 80%]
+tests/test_tools.py::test_shipping_total_to_lviv PASSED                  [ 83%]
+tests/test_tools.py::test_shipping_unknown_city PASSED                   [ 86%]
+tests/test_tools.py::test_discount_percent_with_cap PASSED               [ 90%]
+tests/test_tools.py::test_discount_min_price_not_met PASSED              [ 93%]
+tests/test_tools.py::test_invalid_args_return_json_not_exception PASSED  [ 96%]
+tests/test_tools.py::test_place_order_picks_cheapest_store_in_stock PASSED [100%]
+
+============================== 30 passed in 0.33s ==============================

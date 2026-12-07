@@ -1,0 +1,271 @@
+{
+  "approve": [
+    {
+      "time": "2026-12-07T22:28:25",
+      "type": "llm",
+      "step": 1,
+      "seconds": 1.12,
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "args": {
+            "query": "Anker Soundcore Life Q30",
+            "category": "any"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:25",
+      "type": "tool",
+      "step": 1,
+      "name": "product_search",
+      "args": {
+        "query": "Anker Soundcore Life Q30",
+        "category": "any"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "count": 1,
+          "items": [
+            {
+              "product_id": "HP-106",
+              "name": "Anker Soundcore Life Q30",
+              "category": "over_ear",
+              "anc": true,
+              "battery_h": 40,
+              "rating": 4.6,
+              "min_price": 2799
+            }
+          ]
+        }
+      },
+      "repeat": false,
+      "approved_by_human": null
+    },
+    {
+      "time": "2026-12-07T22:28:26",
+      "type": "llm",
+      "step": 2,
+      "seconds": 0.76,
+      "tool_calls": [
+        {
+          "name": "stock_check",
+          "args": {
+            "product_id": "HP-106",
+            "store": "Rozetka"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:26",
+      "type": "tool",
+      "step": 2,
+      "name": "stock_check",
+      "args": {
+        "product_id": "HP-106",
+        "store": "Rozetka"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "product_id": "HP-106",
+          "store": "Rozetka",
+          "in_stock": true,
+          "quantity": 4
+        }
+      },
+      "repeat": false,
+      "approved_by_human": null
+    },
+    {
+      "time": "2026-12-07T22:28:27",
+      "type": "llm",
+      "step": 3,
+      "seconds": 1.17,
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "args": {
+            "product_id": "HP-106",
+            "quantity": 1,
+            "address": "Львів, відділення Нової пошти №12",
+            "payment_method": "card",
+            "store": "Rozetka"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:27",
+      "type": "tool",
+      "step": 3,
+      "name": "place_order",
+      "args": {
+        "product_id": "HP-106",
+        "quantity": 1,
+        "address": "Львів, відділення Нової пошти №12",
+        "payment_method": "card",
+        "store": "Rozetka"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "order_id": "ORD-83661",
+          "product_id": "HP-106",
+          "store": "Rozetka",
+          "quantity": 1,
+          "total_uah": 2799,
+          "address": "Львів, відділення Нової пошти №12",
+          "payment_method": "card",
+          "status": "paid"
+        }
+      },
+      "repeat": false,
+      "approved_by_human": true
+    },
+    {
+      "time": "2026-12-07T22:28:28",
+      "type": "llm",
+      "step": 4,
+      "seconds": 1.14,
+      "tool_calls": [],
+      "text": "Замовлення оформлено ✅\n\n- Товар: Anker Soundcore Life Q30\n- Кількість: 1 шт.\n- Магазин: Rozetka\n- До сплати: 2799 грн\n- Доставка: Львів, відділення Нової пошти №12\n- Оплата: карткою\n- Номер замовлення: ORD-83661\n\n"
+    }
+  ],
+  "reject": [
+    {
+      "time": "2026-12-07T22:28:29",
+      "type": "llm",
+      "step": 1,
+      "seconds": 0.72,
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "args": {
+            "query": "Anker Soundcore Life Q30",
+            "category": "any"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:29",
+      "type": "tool",
+      "step": 1,
+      "name": "product_search",
+      "args": {
+        "query": "Anker Soundcore Life Q30",
+        "category": "any"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "count": 1,
+          "items": [
+            {
+              "product_id": "HP-106",
+              "name": "Anker Soundcore Life Q30",
+              "category": "over_ear",
+              "anc": true,
+              "battery_h": 40,
+              "rating": 4.6,
+              "min_price": 2799
+            }
+          ]
+        }
+      },
+      "repeat": false,
+      "approved_by_human": null
+    },
+    {
+      "time": "2026-12-07T22:28:30",
+      "type": "llm",
+      "step": 2,
+      "seconds": 0.87,
+      "tool_calls": [
+        {
+          "name": "stock_check",
+          "args": {
+            "product_id": "HP-106",
+            "store": "Rozetka"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:30",
+      "type": "tool",
+      "step": 2,
+      "name": "stock_check",
+      "args": {
+        "product_id": "HP-106",
+        "store": "Rozetka"
+      },
+      "status": "ok",
+      "result": {
+        "status": "ok",
+        "data": {
+          "product_id": "HP-106",
+          "store": "Rozetka",
+          "in_stock": true,
+          "quantity": 4
+        }
+      },
+      "repeat": false,
+      "approved_by_human": null
+    },
+    {
+      "time": "2026-12-07T22:28:31",
+      "type": "llm",
+      "step": 3,
+      "seconds": 1.05,
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "args": {
+            "product_id": "HP-106",
+            "quantity": 1,
+            "address": "Львів, відділення Нової пошти №12",
+            "payment_method": "card",
+            "store": "Rozetka"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "time": "2026-12-07T22:28:31",
+      "type": "human_decision",
+      "decision": "reject",
+      "reason": "покупець передумав",
+      "tool": "place_order",
+      "args": {
+        "product_id": "HP-106",
+        "quantity": 1,
+        "address": "Львів, відділення Нової пошти №12",
+        "payment_method": "card",
+        "store": "Rozetka"
+      }
+    },
+    {
+      "time": "2026-12-07T22:28:32",
+      "type": "llm",
+      "step": 4,
+      "seconds": 1.49,
+      "tool_calls": [],
+      "text": "Не вдалося оформити замовлення: його відхилили на етапі підтвердження.\n\nТовар є в наявності:\n- Anker Soundcore Life Q30 — 2799 грн\n- Магазин: Rozetka\n- Кількість: 4 шт.\n\nЯкщо хочеш, можу спробувати ще раз."
+    }
+  ]
+}
