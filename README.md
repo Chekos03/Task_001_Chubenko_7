@@ -1,4 +1,4 @@
-# \ — Shopping Agent
+# Shopping Agent
 ## 1. Що реалізовано
 
 | Вимога | Де в коді |
